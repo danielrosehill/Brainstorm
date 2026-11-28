@@ -1,0 +1,12 @@
+{
+  "name": "brainstorm",
+  "version": "1.0.0",
+  "description": "Context-aware brainstorming: N distinct, concrete ideas grounded in the user's own context (memory, notes, CV), grouped with a why-it-fits line each, then a tick-box form to choose which to pursue. General, tools/plugins and career variants.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Brainstorm",
+  "license": "MIT",
+  "keywords": ["brainstorming", "ideas", "divergent-thinking", "career", "plugins", "feedback-form"]
+}
