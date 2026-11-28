@@ -20,6 +20,7 @@ Files it may hold (all optional, all plain markdown or JSON):
 | `sources.md` | Where this user's context lives: memory tools and namespaces, note or context stores, how to search them, files to read for given topics (e.g. CV path) |
 | `handoffs.md` | Where to pass results: private plugins or skills that take a company list, a role list, a tool idea (e.g. a job-search plugin) |
 | `config.json` | Defaults: `{"default_count": 20, "form_template": "priority", "save_dir": "..."}`; per-skill counts under the skill name, e.g. `{"brainstorm-career": {"companies": 100}}` |
+| `solutions.md` | For brainstorm-solutions: where research workspaces go, naming convention, any index to register them in, the skill that opens a new session |
 | `exclusions.md` | Things never to suggest again (ruled-out companies, rejected ideas), one per line with a reason and date |
 
 If the folder doesn't exist, use section 2 as is. Don't create it unprompted; offer it once at the

@@ -6,3 +6,5 @@
 - Shared procedure lives in `references/` (context gathering, list format, form handoff). Skills point to it rather than repeating it.
 - No personal details in this repo. Where a user's context lives, their CV path and any private plugins to hand results to go in the user-data overlay (`references/user-context.md` section 1), never here.
 - No scripts, nothing to build. Validation is a read-through of each SKILL.md plus a catalogue search after release.
+- Lineage: `skills/brainstorm-solutions` came from the retired `brainstorm-solutions` plugin (danielrosehill/brainstorm-solutions-plugin 1.0.2, its `brainstorm` skill), folded in 2026-11-28 for v1.1. Its `deep-research` skill was not carried over: research-space (`research-init`, `deep-dive`) covers it, and its folder layout was stale. Details: README "History".
+- Workspace provisioning for blockers belongs to `research-space`; `brainstorm-solutions` calls its `new-workspace` and only seeds the brief and handover.

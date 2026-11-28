@@ -1,6 +1,6 @@
 ---
 name: brainstorm
-description: Brainstorm N distinct, non-obvious, concrete ideas on any topic, grounded in the user's own context (memory, notes, files they point to such as a CV), grouped by angle with a one-line why-it-fits each, then offer a tick-box form to choose which to pursue and act on the answers. Use on "brainstorm X", "give me 30 ideas for X", "what could I do about X", "list options for X", "ideas for X that suit me". For tools/plugins use brainstorm-tools; for companies, roles and career moves use brainstorm-career.
+description: Brainstorm N distinct, non-obvious, concrete ideas on any topic, grounded in the user's own context (memory, notes, files they point to such as a CV), grouped by angle with a one-line why-it-fits each, then offer a tick-box form to choose which to pursue and act on the answers. Use on "brainstorm X", "give me 30 ideas for X", "what could I do about X", "list options for X", "ideas for X that suit me". For tools/plugins use brainstorm-tools; for companies, roles and career moves use brainstorm-career; for getting past a specific blocker use brainstorm-solutions.
 ---
 
 # Brainstorm
