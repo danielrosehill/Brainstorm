@@ -50,7 +50,7 @@ Default N: **15**. Scope can be narrowed by the request ("for my podcast work", 
 
 - **Build now**: one line per pick with where it would go (existing plugin, or a new repo) and the
   first skill to write. Don't build unasked unless the user's note says to; offer to start the first.
-  If a skill-authoring skill is available (e.g. a "skill-this" / "skill-or-not" / plugin-creation
+  If a skill-authoring skill is available (e.g. a "skill-genie:skill-this" / "skill-or-not" / plugin-creation
   skill), name it as the route.
 - **Add to backlog**: if the user keeps an ideas backlog (overlay `handoffs.md`, or
   `ideation-planning:feature-new-idea` / `idea-capture`), add them there; else save the list.
