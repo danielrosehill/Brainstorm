@@ -73,6 +73,11 @@ Details: [`references/user-context.md`](references/user-context.md).
   `research-space:research-init` and `deep-dive` do that job. Personal paths (index repo, topic folders)
   moved to the user-data overlay.
 
+## Complementary plugins
+
+- [`business-idea-eval`](https://github.com/danielrosehill/Claude-Business-Idea-Eval-Plugin): Evaluate, refine, and develop business ideas through structured lenses — VC review, TAM, B2B/B2C fit, assumptions,…
+- [`ideation-planning`](https://github.com/danielrosehill/Claude-Ideation-Planning-Plugin): Ideation and planning — capture, generate, evaluate, rank, simulate, and plan ideas, with…
+
 ## License
 
 MIT
